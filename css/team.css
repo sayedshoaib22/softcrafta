@@ -138,7 +138,7 @@
 }
 
 .team-title .highlight {
-  background: linear-gradient(135deg, #a78bfa 0%, #60a5fa 50%, #06b6d4 100%);
+  background: linear-gradient(135deg, #1746A2 0%, #3B82F6 50%, #7DB2FF 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -155,7 +155,7 @@
 /* ── Divider line ── */
 .team-divider {
   width: 60px; height: 3px;
-  background: linear-gradient(90deg, #7c3aed, #2563eb, #06b6d4);
+  background: linear-gradient(90deg, #1746A2, #3B82F6, #7DB2FF);
   border-radius: 100px;
   margin: 1.5rem auto 0;
 }
@@ -396,7 +396,7 @@
   top: 14px; right: 14px;
   z-index: 4;
   width: 32px; height: 32px;
-  background: linear-gradient(135deg, #7c3aed, #2563eb);
+  background: linear-gradient(135deg, #1746A2, #3B82F6);
   border-radius: 8px;
   display: flex;
   align-items: center;
@@ -452,9 +452,9 @@
   opacity: 0;
 }
 
-.value-pill:nth-child(1)::before { background: linear-gradient(90deg, #7c3aed, #a78bfa); }
-.value-pill:nth-child(2)::before { background: linear-gradient(90deg, #2563eb, #60a5fa); }
-.value-pill:nth-child(3)::before { background: linear-gradient(90deg, #06b6d4, #22d3ee); }
+.value-pill:nth-child(1)::before { background: linear-gradient(90deg, #1746A2, #7DB2FF); }
+.value-pill:nth-child(2)::before { background: linear-gradient(90deg, #1746A2, #7DB2FF); }
+.value-pill:nth-child(3)::before { background: linear-gradient(90deg, #1746A2, #3B82F6); }
 .value-pill:nth-child(4)::before { background: linear-gradient(90deg, #10b981, #34d399); }
 
 .value-pill:hover {

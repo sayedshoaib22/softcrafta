@@ -1,13 +1,13 @@
 /* SoftCraft AI chatbot */
 .softcraft-ai-root {
-  --ai-bg: #0b1020;
-  --ai-panel: rgba(15, 23, 42, .96);
-  --ai-panel-soft: rgba(30, 41, 59, .72);
-  --ai-border: rgba(148, 163, 184, .2);
-  --ai-accent: #7c3aed;
-  --ai-accent-2: #06b6d4;
-  --ai-text: #f8fafc;
-  --ai-muted: #a8b3c7;
+  --ai-bg: #091747;
+  --ai-panel: rgba(9, 23, 71, .96);
+  --ai-panel-soft: rgba(23, 70, 162, .72);
+  --ai-border: rgba(125, 178, 255, .24);
+  --ai-accent: #3B82F6;
+  --ai-accent-2: #1746A2;
+  --ai-text: #FFFFFF;
+  --ai-muted: #A9BDE0;
   position: relative;
   z-index: 1100;
 }
@@ -23,13 +23,13 @@
   border: 1px solid rgba(129, 140, 248, .45);
   border-radius: 999px;
   color: #fff;
-  background: linear-gradient(135deg, #312e81, #0e7490);
-  box-shadow: 0 12px 35px rgba(30, 64, 175, .35), 0 0 24px rgba(124, 58, 237, .2);
+  background: linear-gradient(135deg, #1746A2, #3B82F6);
+  box-shadow: 0 12px 35px rgba(23, 70, 162, .35), 0 0 24px rgba(59, 130, 246, .18);
   font: 600 .875rem/1 var(--font-body, system-ui, sans-serif);
   cursor: pointer;
   transition: transform .2s ease, box-shadow .2s ease;
 }
-.softcraft-ai-launcher:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(30, 64, 175, .45), 0 0 30px rgba(124, 58, 237, .3); }
+.softcraft-ai-launcher:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(23, 70, 162, .45), 0 0 30px rgba(59, 130, 246, .22); }
 .softcraft-ai-launcher:focus-visible, .softcraft-ai-root button:focus-visible, .softcraft-ai-root textarea:focus-visible { outline: 2px solid #67e8f9; outline-offset: 3px; }
 .softcraft-ai-icon { font-size: 1.1rem; }
 .softcraft-ai-window {
@@ -96,7 +96,7 @@
 .softcraft-ai-consultant-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
 .softcraft-ai-consultant-card { padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius-md); background: rgba(17, 25, 39, .72); }
 .softcraft-ai-consultant-card strong { display: block; margin-bottom: .35rem; font-size: .9rem; }.softcraft-ai-consultant-card span { color: var(--text-muted); font-size: .78rem; line-height: 1.45; }
-.softcraft-ai-page { --ai-bg: #0b1020; --ai-panel: rgba(15, 23, 42, .96); --ai-panel-soft: rgba(30, 41, 59, .72); --ai-border: rgba(148, 163, 184, .2); --ai-accent: #7c3aed; --ai-accent-2: #06b6d4; --ai-text: #f8fafc; --ai-muted: #a8b3c7; min-height: 100dvh; color: var(--ai-text); background: radial-gradient(circle at 12% 0%, rgba(49, 46, 129, .28), transparent 34%), var(--ai-bg); }
+.softcraft-ai-page { --ai-bg: #091747; --ai-panel: rgba(9, 23, 71, .96); --ai-panel-soft: rgba(23, 70, 162, .72); --ai-border: rgba(125, 178, 255, .24); --ai-accent: #3B82F6; --ai-accent-2: #1746A2; --ai-text: #FFFFFF; --ai-muted: #A9BDE0; min-height: 100dvh; color: var(--ai-text); background: radial-gradient(circle at 12% 0%, rgba(59, 130, 246, .20), transparent 34%), var(--ai-bg); }
 .softcraft-ai-page-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: min(1180px, calc(100% - 2rem)); margin: 0 auto; padding: 1.1rem 0; border-bottom: 1px solid var(--ai-border); }
 .softcraft-ai-back, .softcraft-ai-new-chat { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid var(--ai-border); border-radius: 10px; padding: .6rem .8rem; color: var(--ai-muted); background: rgba(15, 23, 42, .6); font: inherit; text-decoration: none; cursor: pointer; }
 .softcraft-ai-back:hover, .softcraft-ai-new-chat:hover { color: #fff; border-color: rgba(103, 232, 249, .5); }

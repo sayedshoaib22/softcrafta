@@ -74,6 +74,18 @@
   </url>
 
   <url>
+    <loc>https://softcrafta.in/blog.html</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url><loc>https://softcrafta.in/ai.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://softcrafta.in/ap-cargos.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://softcrafta.in/ap-travel-rental.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://softcrafta.in/animoro.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://softcrafta.in/shree-shiv-divy.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+
+  <url>
     <loc>https://softcrafta.in/privacy-policy.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>

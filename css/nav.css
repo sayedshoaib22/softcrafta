@@ -19,7 +19,7 @@
 }
 
 .site-header.scrolled {
-  background: rgba(5, 7, 13, 0.7);
+  background: rgba(9, 23, 71, 0.82);
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
@@ -32,7 +32,7 @@
   justify-content: space-between;
   min-height: 74px;
   gap: 1.25rem;
-  background: rgba(7, 10, 18, 0.68);
+  background: rgba(9, 23, 71, 0.82);
   border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 18px;
   padding: 0.4rem 1rem 0.4rem 1rem;

@@ -12,7 +12,7 @@ function waLink(msg) {
 }
 
 const HEADER_HTML = `
-<header class="site-header transparent" role="banner">
+<header class="site-header transparent agency-nav" role="banner">
   <div class="container">
     <div class="header-inner">
       <a href="index.html" class="logo" aria-label="SoftCrafta Home">
@@ -21,43 +21,19 @@ const HEADER_HTML = `
 
       <nav class="main-nav" role="navigation" aria-label="Main navigation">
         <a href="index.html" class="nav-link">Home</a>
-
-        <div class="nav-dropdown">
-          <a href="services.html" class="nav-link">Services ▾</a>
-          <div class="nav-dropdown-menu" role="menu">
-            <a href="website-development.html" class="dropdown-item" role="menuitem">
-              <div class="dropdown-icon icon-blue">🌐</div>
-              <div><div style="font-weight:600;color:var(--text-primary);font-size:.8125rem">Website Development</div><div style="font-size:.75rem">Responsive, SEO-ready websites</div></div>
-            </a>
-            <a href="software-development.html" class="dropdown-item" role="menuitem">
-              <div class="dropdown-icon icon-cyan">💻</div>
-              <div><div style="font-weight:600;color:var(--text-primary);font-size:.8125rem">Software Development</div><div style="font-size:.75rem">Custom CRM, ERP, web apps</div></div>
-            </a>
-            <a href="ai-solutions.html" class="dropdown-item" role="menuitem">
-              <div class="dropdown-icon icon-purple">🤖</div>
-              <div><div style="font-weight:600;color:var(--text-primary);font-size:.8125rem">AI Solutions</div><div style="font-size:.75rem">Chatbots, automation, agents</div></div>
-            </a>
-            <a href="seo-digital-growth.html" class="dropdown-item" role="menuitem">
-              <div class="dropdown-icon icon-green">📈</div>
-              <div><div style="font-weight:600;color:var(--text-primary);font-size:.8125rem">SEO & Digital Growth</div><div style="font-size:.75rem">Search visibility & strategy</div></div>
-            </a>
-          </div>
-        </div>
-
-        <a href="portfolio.html" class="nav-link">Our Work</a>
-        <a href="team.html" class="nav-link">Team</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="portfolio.html" class="nav-link">Projects</a>
         <a href="pricing.html" class="nav-link">Pricing</a>
         <a href="about.html" class="nav-link">About</a>
-        <a href="blog.html" class="nav-link">Blog</a>
-        <a href="reviews/index.html" class="nav-link">Reviews</a>
+        <a href="blog.html" class="nav-link">Insights</a>
         <a href="contact.html" class="nav-link">Contact</a>
       </nav>
 
       <div class="header-actions">
         <a href="${waLink()}" class="btn btn-outline btn-sm" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
-          <span>💬</span> WhatsApp
+          <span aria-hidden="true">↗</span> WhatsApp
         </a>
-        <a href="contact.html" class="btn btn-primary btn-sm">Get a Free Quote</a>
+        <a href="contact.html" class="btn btn-primary btn-sm">Let&apos;s Talk</a>
       </div>
 
       <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
