@@ -11,19 +11,19 @@
 /* --- CSS Variables --- */
 :root {
   /* Backgrounds */
-  --bg-base:        #091747;
-  --bg-surface:     #0D2C8E;
-  --bg-elevated:    #1746A2;
-  --bg-card:        #1746A2;
-  --bg-card-hover:  #0D2C8E;
+  --bg-base:        #080D1A;
+  --bg-surface:     #0D1628;
+  --bg-elevated:    #111B30;
+  --bg-card:        #111B30;
+  --bg-card-hover:  #0D1628;
 
   /* Brand Colors */
-  --primary:        #3B82F6;
-  --primary-light:  #7DB2FF;
-  --primary-glow:   rgba(59, 130, 246, 0.16);
-  --accent-cyan:    #7DB2FF;
-  --accent-purple:  #3B82F6;
-  --accent-indigo:  #1746A2;
+  --primary:        #754BFF;
+  --primary-light:  #22D3EE;
+  --primary-glow:   rgba(117, 75, 255, 0.16);
+  --accent-cyan:    #22D3EE;
+  --accent-purple:  #754BFF;
+  --accent-indigo:  #0D1628;
 
   /* Text */
   --text-primary:   #FFFFFF;
@@ -372,7 +372,9 @@ p { color: var(--text-secondary); line-height: 1.75; }
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 50% 50%, rgba(59, 130, 246, 0.16) 0%, transparent 70%);
+  background:
+    radial-gradient(ellipse at 30% 50%, rgba(117, 75, 255, 0.18) 0%, transparent 55%),
+    radial-gradient(ellipse at 70% 50%, rgba(34, 211, 238, 0.12) 0%, transparent 55%);
 }
 .cta-inner {
   position: relative;

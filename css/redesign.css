@@ -1,6 +1,6 @@
 :root {
   --agency-radius: 22px;
-  --agency-border: rgba(125, 178, 255, 0.20);
+  --agency-border: rgba(34, 211, 238, 0.20);
 }
 
 .agency-nav .header-inner {
@@ -23,15 +23,16 @@
 
 .agency-nav .nav-link.active,
 .agency-nav .nav-link:hover {
-  background: rgba(125, 178, 255, 0.10);
+  background: rgba(34, 211, 238, 0.10);
 }
 
 .agency-hero {
   min-height: 760px;
   padding: 9.5rem 0 5.5rem;
   background:
-    radial-gradient(circle at 78% 30%, rgba(59, 130, 246, 0.30), transparent 24%),
-    linear-gradient(135deg, #091747 0%, #0D2C8E 62%, #1746A2 100%);
+    radial-gradient(circle at 78% 30%, rgba(34, 211, 238, 0.20), transparent 24%),
+    radial-gradient(circle at 18% 75%, rgba(117, 75, 255, 0.24), transparent 32%),
+    linear-gradient(135deg, #080D1A 0%, #0D1628 62%, #111B30 100%);
   overflow: hidden;
 }
 
@@ -278,6 +279,63 @@
 
 .agency-section {
   padding: 7rem 0;
+}
+
+.agency-section:not(.section-dark) {
+  background: #F8FAFC;
+  color: #080D1A;
+}
+
+.agency-section:not(.section-dark) h2,
+.agency-section:not(.section-dark) h3,
+.agency-section:not(.section-dark) h4 {
+  color: #080D1A;
+}
+
+.agency-section:not(.section-dark) p,
+.agency-section:not(.section-dark) .agency-section-head p {
+  color: #64748B;
+}
+
+.agency-section:not(.section-dark) .section-label {
+  color: #64748B;
+}
+
+.agency-section:not(.section-dark) .section-label::before {
+  background: #754BFF;
+}
+
+.agency-section:not(.section-dark) .agency-service {
+  background: linear-gradient(145deg, #111B30, #0D1628);
+  border-color: rgba(117, 75, 255, 0.24);
+}
+
+.agency-section:not(.section-dark) .agency-service h3,
+.agency-section:not(.section-dark) .agency-service-link {
+  color: #F8FAFC;
+}
+
+.agency-section:not(.section-dark) .agency-service p {
+  color: #C5CCE0;
+}
+
+.agency-section:not(.section-dark) .agency-price-card {
+  background: linear-gradient(145deg, #111B30, #0D1628);
+  border-color: rgba(117, 75, 255, 0.24);
+}
+
+.agency-section:not(.section-dark) .agency-price-card h3,
+.agency-section:not(.section-dark) .agency-price-card .price {
+  color: #F8FAFC;
+}
+
+.agency-section:not(.section-dark) .agency-price-card p {
+  color: #C5CCE0;
+}
+
+.agency-section.section-dark {
+  background: #080D1A;
+  color: #F8FAFC;
 }
 
 .agency-section-head {
