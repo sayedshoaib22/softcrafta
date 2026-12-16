@@ -1,6 +1,6 @@
 :root {
   --agency-radius: 22px;
-  --agency-border: rgba(34, 211, 238, 0.20);
+  --agency-border: rgba(38, 52, 81, 0.92);
 }
 
 .agency-nav .header-inner {
@@ -282,60 +282,60 @@
 }
 
 .agency-section:not(.section-dark) {
-  background: #F8FAFC;
-  color: #080D1A;
+  background: #080B18;
+  color: #F5F7FF;
 }
 
 .agency-section:not(.section-dark) h2,
 .agency-section:not(.section-dark) h3,
 .agency-section:not(.section-dark) h4 {
-  color: #080D1A;
+  color: #F5F7FF;
 }
 
 .agency-section:not(.section-dark) p,
 .agency-section:not(.section-dark) .agency-section-head p {
-  color: #64748B;
+ color: #A6B0C8;
 }
 
 .agency-section:not(.section-dark) .section-label {
-  color: #64748B;
+ color: #A6B0C8;
 }
 
 .agency-section:not(.section-dark) .section-label::before {
-  background: #754BFF;
+  background: linear-gradient(90deg, #7047FF, #00D9FF);
 }
 
 .agency-section:not(.section-dark) .agency-service {
-  background: linear-gradient(145deg, #111B30, #0D1628);
-  border-color: rgba(117, 75, 255, 0.24);
+  background: linear-gradient(145deg, #121C35, #0E1428);
+  border-color: rgba(112, 71, 255, 0.24);
 }
 
 .agency-section:not(.section-dark) .agency-service h3,
 .agency-section:not(.section-dark) .agency-service-link {
-  color: #F8FAFC;
+  color: #F5F7FF;
 }
 
 .agency-section:not(.section-dark) .agency-service p {
-  color: #C5CCE0;
+  color: #A6B0C8;
 }
 
 .agency-section:not(.section-dark) .agency-price-card {
-  background: linear-gradient(145deg, #111B30, #0D1628);
-  border-color: rgba(117, 75, 255, 0.24);
+  background: linear-gradient(145deg, #121C35, #0E1428);
+  border-color: rgba(112, 71, 255, 0.24);
 }
 
 .agency-section:not(.section-dark) .agency-price-card h3,
 .agency-section:not(.section-dark) .agency-price-card .price {
-  color: #F8FAFC;
+  color: #F5F7FF;
 }
 
 .agency-section:not(.section-dark) .agency-price-card p {
-  color: #C5CCE0;
+  color: #A6B0C8;
 }
 
 .agency-section.section-dark {
-  background: #080D1A;
-  color: #F8FAFC;
+  background: #0E1428;
+  color: #F5F7FF;
 }
 
 .agency-section-head {

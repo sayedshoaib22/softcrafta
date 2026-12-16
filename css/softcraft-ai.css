@@ -1,13 +1,13 @@
 /* SoftCraft AI chatbot */
 .softcraft-ai-root {
-  --ai-bg: #091747;
-  --ai-panel: rgba(9, 23, 71, .96);
-  --ai-panel-soft: rgba(23, 70, 162, .72);
-  --ai-border: rgba(125, 178, 255, .24);
-  --ai-accent: #3B82F6;
-  --ai-accent-2: #1746A2;
-  --ai-text: #FFFFFF;
-  --ai-muted: #A9BDE0;
+  --ai-bg: #080B18;
+  --ai-panel: rgba(14, 20, 40, .96);
+  --ai-panel-soft: rgba(18, 28, 53, .88);
+  --ai-border: rgba(38, 52, 81, .9);
+  --ai-accent: #7047FF;
+  --ai-accent-2: #00D9FF;
+  --ai-text: #F5F7FF;
+  --ai-muted: #A6B0C8;
   position: relative;
   z-index: 1100;
 }
@@ -23,14 +23,14 @@
   border: 1px solid rgba(129, 140, 248, .45);
   border-radius: 999px;
   color: #fff;
-  background: linear-gradient(135deg, #1746A2, #3B82F6);
-  box-shadow: 0 12px 35px rgba(23, 70, 162, .35), 0 0 24px rgba(59, 130, 246, .18);
+  background: linear-gradient(135deg, #7047FF, #5936D5);
+  box-shadow: 0 12px 35px rgba(112, 71, 255, .3), 0 0 24px rgba(0, 217, 255, .12);
   font: 600 .875rem/1 var(--font-body, system-ui, sans-serif);
   cursor: pointer;
   transition: transform .2s ease, box-shadow .2s ease;
 }
-.softcraft-ai-launcher:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(23, 70, 162, .45), 0 0 30px rgba(59, 130, 246, .22); }
-.softcraft-ai-launcher:focus-visible, .softcraft-ai-root button:focus-visible, .softcraft-ai-root textarea:focus-visible { outline: 2px solid #67e8f9; outline-offset: 3px; }
+.softcraft-ai-launcher:hover { transform: translateY(-3px); box-shadow: 0 16px 40px rgba(112, 71, 255, .4), 0 0 30px rgba(0, 217, 255, .16); }
+.softcraft-ai-launcher:focus-visible, .softcraft-ai-root button:focus-visible, .softcraft-ai-root textarea:focus-visible { outline: 2px solid #00D9FF; outline-offset: 3px; }
 .softcraft-ai-icon { font-size: 1.1rem; }
 .softcraft-ai-window {
   position: fixed;
@@ -60,10 +60,10 @@
   flex: 0 0 auto;
   padding: .95rem 1rem;
   border-bottom: 1px solid var(--ai-border);
-  background: linear-gradient(135deg, rgba(49, 46, 129, .8), rgba(8, 47, 73, .78));
+  background: linear-gradient(135deg, rgba(112, 71, 255, .22), rgba(0, 217, 255, .08));
 }
 .softcraft-ai-brand { display: flex; align-items: center; gap: .65rem; min-width: 0; }
-.softcraft-ai-logo { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; background: linear-gradient(135deg, var(--ai-accent), var(--ai-accent-2)); box-shadow: 0 0 18px rgba(6, 182, 212, .3); }
+.softcraft-ai-logo { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; background: linear-gradient(135deg, var(--ai-accent), var(--ai-accent-2)); box-shadow: 0 0 18px rgba(112, 71, 255, .3); }
 .softcraft-ai-title { margin: 0; font-size: 1rem; }
 .softcraft-ai-subtitle { margin: .15rem 0 0; color: var(--ai-muted); font-size: .72rem; }
 .softcraft-ai-actions { display: flex; gap: .25rem; margin-left: auto; }
@@ -96,7 +96,7 @@
 .softcraft-ai-consultant-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: .75rem; }
 .softcraft-ai-consultant-card { padding: 1rem; border: 1px solid var(--border); border-radius: var(--radius-md); background: rgba(17, 25, 39, .72); }
 .softcraft-ai-consultant-card strong { display: block; margin-bottom: .35rem; font-size: .9rem; }.softcraft-ai-consultant-card span { color: var(--text-muted); font-size: .78rem; line-height: 1.45; }
-.softcraft-ai-page { --ai-bg: #091747; --ai-panel: rgba(9, 23, 71, .96); --ai-panel-soft: rgba(23, 70, 162, .72); --ai-border: rgba(125, 178, 255, .24); --ai-accent: #3B82F6; --ai-accent-2: #1746A2; --ai-text: #FFFFFF; --ai-muted: #A9BDE0; min-height: 100dvh; color: var(--ai-text); background: radial-gradient(circle at 12% 0%, rgba(59, 130, 246, .20), transparent 34%), var(--ai-bg); }
+.softcraft-ai-page { --ai-bg: #080B18; --ai-panel: rgba(14, 20, 40, .96); --ai-panel-soft: rgba(18, 28, 53, .88); --ai-border: rgba(38, 52, 81, .9); --ai-accent: #7047FF; --ai-accent-2: #00D9FF; --ai-text: #F5F7FF; --ai-muted: #A6B0C8; min-height: 100dvh; color: var(--ai-text); background: radial-gradient(circle at 12% 0%, rgba(112, 71, 255, .16), transparent 34%), var(--ai-bg); }
 .softcraft-ai-page-header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: min(1180px, calc(100% - 2rem)); margin: 0 auto; padding: 1.1rem 0; border-bottom: 1px solid var(--ai-border); }
 .softcraft-ai-back, .softcraft-ai-new-chat { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid var(--ai-border); border-radius: 10px; padding: .6rem .8rem; color: var(--ai-muted); background: rgba(15, 23, 42, .6); font: inherit; text-decoration: none; cursor: pointer; }
 .softcraft-ai-back:hover, .softcraft-ai-new-chat:hover { color: #fff; border-color: rgba(103, 232, 249, .5); }

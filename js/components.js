@@ -45,25 +45,25 @@ const HEADER_HTML = `
 
 <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
   <nav class="mobile-nav" aria-label="Mobile navigation">
-    <a href="index.html" class="mobile-nav-link">🏠 Home</a>
-    <a href="services.html" class="mobile-nav-link">🧩 Services</a>
+    <a href="index.html" class="mobile-nav-link">Home</a>
+    <a href="services.html" class="mobile-nav-link">Services</a>
 
     <div class="mobile-nav-section">
       <div class="mobile-nav-section-title">Our Solutions</div>
-      <a href="website-development.html" class="mobile-nav-link">🌐 Website Development</a>
-      <a href="software-development.html" class="mobile-nav-link">💻 Software Development</a>
-      <a href="ai-solutions.html" class="mobile-nav-link">🤖 AI Solutions</a>
-      <a href="seo-digital-growth.html" class="mobile-nav-link">📈 SEO & Digital Growth</a>
+      <a href="website-development.html" class="mobile-nav-link">Website Development</a>
+      <a href="software-development.html" class="mobile-nav-link">Software Development</a>
+      <a href="ai-solutions.html" class="mobile-nav-link">AI Solutions</a>
+      <a href="seo-digital-growth.html" class="mobile-nav-link">SEO & Digital Growth</a>
     </div>
 
     <div class="mobile-nav-section">
-      <a href="portfolio.html" class="mobile-nav-link">🗂️ Our Work</a>
-      <a href="team.html" class="mobile-nav-link">👥 Team</a>
-      <a href="pricing.html" class="mobile-nav-link">💰 Pricing</a>
+      <a href="portfolio.html" class="mobile-nav-link">Our Work</a>
+      <a href="team.html" class="mobile-nav-link">Team</a>
+      <a href="pricing.html" class="mobile-nav-link">Pricing</a>
       <a href="about.html" class="mobile-nav-link">ℹ️ About</a>
-      <a href="blog.html" class="mobile-nav-link">📝 Blog</a>
-      <a href="reviews/index.html" class="mobile-nav-link">⭐ Reviews</a>
-      <a href="contact.html" class="mobile-nav-link">📞 Contact</a>
+      <a href="blog.html" class="mobile-nav-link">Blog</a>
+      <a href="reviews/index.html" class="mobile-nav-link">Reviews</a>
+      <a href="contact.html" class="mobile-nav-link">Contact</a>
     </div>
   </nav>
 
